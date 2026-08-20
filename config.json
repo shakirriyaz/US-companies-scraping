@@ -1,0 +1,24 @@
+{
+  "_comment": "Edit freely. Add/remove NAICS codes and keywords per profile, or add a whole new profile block. No code editing needed -- the script just reads this file.",
+
+  "software": {
+    "naics": ["541511", "541512", "541519", "541618", "541990"],
+    "keywords": ["software development", "custom software", "IT support", "systems integration", "web application", "cloud migration"],
+    "recipient_type_names": ["Small Business"],
+    "max_recipient_pulled_total": 10000000
+  },
+
+  "civil_engineering": {
+    "naics": ["541330", "236220", "237310", "237990", "541620"],
+    "keywords": ["civil engineering", "engineering design services", "construction management", "infrastructure design", "site design"],
+    "recipient_type_names": ["Small Business"],
+    "max_recipient_pulled_total": 10000000
+  },
+
+  "proposal_writing": {
+    "naics": ["541611", "541618", "541990"],
+    "keywords": ["proposal writing", "grant writing", "technical writing support", "capture management"],
+    "recipient_type_names": ["Small Business"],
+    "max_recipient_pulled_total": 10000000
+  }
+}
